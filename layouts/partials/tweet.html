@@ -1,0 +1,18 @@
+{{- /* Embeds a tweet, or links to it when it's deleted, private or unreachable. */ -}}
+{{- $html := "" -}}
+{{- $url := printf "https://api.twitter.com/1/statuses/oembed.json?id=%s&dnt=false" .id -}}
+{{- if .hideThread }}{{ $url = printf "%s&hide_thread=1" $url }}{{ end -}}
+{{- with try (resources.GetRemote $url) -}}
+  {{- if not .Err -}}
+    {{- with .Value -}}
+      {{- with try (transform.Unmarshal .Content) -}}
+        {{- if not .Err }}{{ $html = .Value.html }}{{ end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $html -}}
+  {{ . | safeHTML }}
+{{- else -}}
+  <p><a href="https://twitter.com/i/status/{{ .id }}">View on Twitter</a></p>
+{{- end -}}

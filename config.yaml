@@ -1,13 +1,14 @@
 baseURL: https://theindieweb.com
-languageCode: en-us
+locale: en-us
 title: The Indie Web
 permalinks:
   posts: /:slug
   category: /:slug
   tags: /tag/:slug
 
-paginate: 10
-paginatePath: ''
+pagination:
+  pagerSize: 10
+  path: ''
 
 taxonomies:
   category: category
