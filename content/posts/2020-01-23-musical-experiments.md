@@ -10,8 +10,6 @@ It's Throwback Thursday, and this project is still just as beautiful and fun as 
 
 Berlin-based developer [Martin Wecke](https://martinwecke.de/) has created a fantastic minimal set of [browser based instruments](https://martinwecke.de/%F0%9F%8E%B5/) that are both aesthetically beautiful, and simple to use!
 
-{{< instagram Bi4rSechAOx >}}
-
 **There are three experiments in all:**
 The first, a cycling beat machine that you can play with your keyboard (and for the musically challenged, it will make sure your beats are in time).
 
@@ -22,8 +20,6 @@ And thirdly, what could best be described as a wobble machine, which gets more a
 <!--more-->
 
 Martin really spends a solid amount of time making all of his projects a visual delight.
-
-{{< instagram BzxNwyYFSHJ >}}
 
 On the front end, all these instruments look to be made the same---a canvas layer providing some elegant interactions (especially on mobile).
 

@@ -20,8 +20,6 @@ Looking through the catalog, you can recognize some of the generative algorithms
 
 Each scarf is knitted on an industrial knitting machine, and my-oh-my is it a beast.
 
-{{< twitter 1036679996255813632 >}}
-
 Giving the catalog a brief browse, it's very easy to see that these don't sit on the shelf long. In fact they look to be completely sold out as I write this!
 
 Without a doubt, the best way to get your hands on one would be to follow the [KnitYak](https://twitter.com/knityak) Twitter account, look for release announcements, and jump on them the moment they're posted.

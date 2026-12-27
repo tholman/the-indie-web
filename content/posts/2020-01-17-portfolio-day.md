@@ -16,8 +16,6 @@ Australian Artist [Milly Que](https://www.millyque.com/)'s illustrations are jus
 
 [Geneva Bowers](https://www.genevab.com/) manages to bring life and a special sparkle of wonder into all of her work!
 
-{{< twitter 1217193582920073226 >}}
-
 [Cassandra Jean](http://cassandrajeanart.blogspot.com/)'s color palettes give such mysterious energy to each and every artwork. It's like you can feel them coming to life.
 
 {{< twitter 1217445523600433152 >}}
@@ -33,8 +31,6 @@ Australian Artist [Milly Que](https://www.millyque.com/)'s illustrations are jus
 {{< twitter 1217220101763731458 >}}
 
 [Eddie H.Hinestroza](https://eddiehernandez9655.artstation.com/)'s environment scenes really pull you in. There's so much detail and life in every square inch, they just pull you away to another place.
-
-{{< twitter 1217307828152610816 >}}
 
 Really, there are so so so many more amazing folio's out there, I really recommend checking out the hashtag ([#PortfolioDay](https://twitter.com/hashtag/PortfolioDay)) and crawling through them. Find a few new artists, and watch as they grow and evolve their work over the coming years!
 

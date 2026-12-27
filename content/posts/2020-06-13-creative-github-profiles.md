@@ -22,8 +22,6 @@ Now, we know that we're working with a simple readme, which seems limiting, but 
 
 [Marcy Sutton](https://github.com/marcysutton) was quick to the races! With a beautifully made custom banner that adds a professional and creative flair that makes the profile come alive.
 
-{{< tweet-nothread 1281077544146530304 >}}
-
 Here's an old classic that we will never forget, and that will hopefully never go out of fashion, the visitor counter!
 
 Ryan Lanciaux has created a [fantastic guide](https://dev.to/ryanlanciaux/quick-github-profile-visit-counter-14en), as well as a forkable glitch repository that you can use to add your own visitor counter, cleverly, when the image is requested the server can increment a counter, which then itself will update how the image is rendered on its next request!

@@ -16,8 +16,6 @@ Bernadette Sheridan has a type of synesthesia whereby letters and numbers appear
 
 You may be surprised by what you find. For me, I'm a long combination of blues, with a yellow flair right at the end. You can play around with random names on the site, or browse the project's [Twitter account](https://twitter.com/SynesthesiaMe) and see everyone sharing their colors!
 
-{{< tweet-nothread 1227050960125648897 >}}
-
 The project has done a fantastic job of raising awareness of the condition, and to boot, allows you [buy a beautiful](https://www.etsy.com/shop/SynesthesiaMe), clean print of whichever word you choose. Which can make for a wonderful and unique gift, as well as a perpetual talking point!
 
 <!--more-->

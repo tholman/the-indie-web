@@ -10,8 +10,6 @@ Note-taking is as old as time and over the years there have been various note-ta
 
 [Manifest.App](https://www.manifest.app/) is a great grid-based, sticky-note-esque note-taking app, (built by [Jonathon Toon](https://jonathontoon.com/)) that runs nicely in your browser.
 
-{{< twitter 1215117704719298560 >}}
-
 Manifest utilizes a neat grid structure, ensuring your notes sit nice and cleanly on the page. You can click and drag, adding as many notes as you like. The pinboard streteches nicely to your whims, working great on both big and small screens.
 
 In an effort to keep things as simple as possible, features are scarce (in a good way). This keeps your notes short and precise, without the need to overflow the page.

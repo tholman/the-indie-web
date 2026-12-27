@@ -21,8 +21,6 @@ Of course, there's a little more running behind the scenes. The demo is built to
 
 Honestly, the console looks great for those who are looking to get into creative coding, but want to limit their scope to the beautiful and quirky old school looks. You can start digging into the PICO8 world [here](https://www.lexaloffle.com/pico-8.php?page=faq).
 
-{{< tweet 1128986397459800069 >}}
-
 Following the hashtags on the tweets, you can see there're a whole lot of [amazing PICO8 developers](https://twitter.com/hashtag/tweetjam) out there creating some really neat stuff. Definitely check them out if you're looking for some inspiration.
 
 I was lucky enough to see Mathieu present at Front Trends in 2017, where he talked about some of his amazing demos, as well as "tiny javascript" (something I like to cover often on this blog under the tag _microcode_). It was both educational and really, really impressive.

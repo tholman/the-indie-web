@@ -15,8 +15,6 @@ And so here we are, a little recap of some of the best works in January's #Plott
 
 Netpraxis created some very nice designs using [moiré patterns](https://en.wikipedia.org/wiki/Moir%C3%A9_pattern) which are complex patterns that emerge by overlaying two simple patterns on top of each other. They can look endlessly complex and simple at the same time.
 
-{{< twitter 1212354990963970048 >}}
-
 Julien Gachadoat created some super clean, mechanical-esque plots. I haven't really seen anything like it.
 
 {{< twitter 1212666932157022208 >}}
@@ -31,8 +29,6 @@ Tyler Hobbs used a plotter to draw outlines of circles, and then painted the col
 
 Louis Hoebregts recreated some Keith Haring works with a creative grid of swirls.
 
-{{< twitter 1217111247038111749 >}}
-
 Yuin Chien plotted out 2D renderings of folded paper based on origami diagrams. With beautiful colored markers on black paper, they truly pop out of the page.
 
 {{< twitter 1218403008658063360 >}}
@@ -40,8 +36,6 @@ Yuin Chien plotted out 2D renderings of folded paper based on origami diagrams. 
 <!--more-->
 
 Paul Rickards has continued his amazing creativity with his work on shaded triangles. Those crosshatches must really push the plotter to its limits.
-
-{{< twitter 1219756399510552578 >}}
 
 ShornOne played with [stippling](https://en.wikipedia.org/wiki/Stippling), creating patterns and images from small dots.
 

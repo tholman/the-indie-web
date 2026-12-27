@@ -14,8 +14,6 @@ Ever since variable fonts were introduced to the web, we've been seeing more and
 
 Now, [Marvin Visions](https://www.readvisions.com/marvin) *was* released in 2017. But it's really just too amazing not to write about!
 
-{{< twitter 1069625227729125377 >}}
-
 The website itself shows off how sleek and versatile variable fonts can be, resizing seamlessly from thick to thin, tall to short.
 
 <!--more-->
