@@ -12,6 +12,6 @@ title: Pumpkin Jam
 category: WideWeirdWeb
 ---
 
-_Pumpkins dancing to music seems approriate._
+_Pumpkins dancing to music seems appropriate._
 
 [Pumpkin Jam](https://www.clicktorelease.com/code/pumpkin-jam) - by [Jaume Sanchez](https://www.clicktorelease.com)

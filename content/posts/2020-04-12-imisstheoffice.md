@@ -29,5 +29,5 @@ The [Passive Aggressive Office Simulator](https://github.com/tholman/office-simu
 The code is open source, and is a very simple build, showing off the bare minimums of a Slack bot, which makes it rife for forking and creating something of your own!
 
 ➶ [I miss the office](https://imisstheoffice.eu/)  
-➶ [Passive Agressive Office Simulator](https://github.com/tholman/office-simulator)
+➶ [Passive Aggressive Office Simulator](https://github.com/tholman/office-simulator)
 

@@ -22,7 +22,7 @@ If you're not the gaming type, you can watch some great playthroughs online, lik
 
 {{< youtube wZEbr8rMbDg >}}
 
-One of the big difficulties in game development is propperly managing the scope of the project. Keeping it fun, while keeping the gameplay challenging. Leg breaker does this wonderfully, keeping fully within its means, while keeping you coming back for more.
+One of the big difficulties in game development is properly managing the scope of the project. Keeping it fun, while keeping the gameplay challenging. Leg breaker does this wonderfully, keeping fully within its means, while keeping you coming back for more.
 
 All of the game's art is of the handcrafted pixel variety, and the sounds are perfectly molded to send a chill up and down your spine on each and every painful jump you make.
 
