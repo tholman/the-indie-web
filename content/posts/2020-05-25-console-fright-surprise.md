@@ -7,7 +7,7 @@ tags: [pranks]
 image: https://tiw.accelerator.net/console-spider.png;resize(450,400,fit)/quantize(20)/quality(20).png
 ---
 
-![A Spidery Suprise](https://tiw.accelerator.net/console-spider.png;resize(450,400,fit)/quantize(20)/quality(20).png)
+![A Spidery Surprise](https://tiw.accelerator.net/console-spider.png;resize(450,400,fit)/quantize(20)/quality(20).png)
 
 I know its there to catch the bugs, but nope, nope nope.
 

@@ -12,6 +12,6 @@ title: Motion Periodic Table
 category: Resource
 ---
 
-_Pretty self explanitory, a periodic table of motion!_
+_Pretty self explanatory, a periodic table of motion!_
 
 [Motion Periodic Table](http://foxcodex.html.xdomain.jp/) - by [Kazuki Akamine](https://www.facebook.com/kazuki.akamine.16)

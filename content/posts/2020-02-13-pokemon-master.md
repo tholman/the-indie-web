@@ -6,7 +6,7 @@ more: "And the tech?"
 tags: [vue, "open source"]
 ---
 
-At this point in our lives Pokémon is, and will always be, one of the best-selling and most popular games in existance... but everyone's attention fades with time. Still, a huge community of people continue to stick with the game and follow it through its many stages.
+At this point in our lives Pokémon is, and will always be, one of the best-selling and most popular games in existence... but everyone's attention fades with time. Still, a huge community of people continue to stick with the game and follow it through its many stages.
 
 For me, I fell off in the last few years... BUT, that doesn't make this amazing quiz, [Pokémon Master](https://weichiachang.github.io/pokemon-master/#/game), any less interesting and fun.
 

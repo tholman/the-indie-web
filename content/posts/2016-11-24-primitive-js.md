@@ -12,6 +12,6 @@ title: Primitive JS
 category: Coding
 ---
 
-_Redraw images with primative shapes._
+_Redraw images with primitive shapes._
 
 [Primitive JS](https://ondras.github.io/primitive.js) - by [Ondřej Žára](http://ondras.zarovi.cz/)

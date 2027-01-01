@@ -30,7 +30,7 @@ Sladix plotted [reaction diffusion](https://en.wikipedia.org/wiki/Reaction%E2%80
 
 {{< twitter 1226103884516601856 >}}
 
-Neil Jenkins plotted [archimedian spirals](http://mathworld.wolfram.com/ArchimedeanSpiral.html) with images behind them, creating intricate mesmerizing plots!
+Neil Jenkins plotted [archimedean spirals](http://mathworld.wolfram.com/ArchimedeanSpiral.html) with images behind them, creating intricate mesmerizing plots!
 
 Rev Dan Catt created a grid of vase patterns with beautiful blue ink. The overlapping patterns really make them pop off the page.
 
